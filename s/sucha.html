@@ -347,7 +347,7 @@ html.translated-ltr,html:not(:lang(he)):not(:lang(iw)){direction:ltr}html.transl
 <p>"לחצרות החסידים היתה השפעה רבה על חיי היהודים בעיירה, וההווי החסידי היה תוסס בתוכה. <strong>חסידי סוכא היו נוסעים ברובם אל הרבי מבובוב</strong>, שהיה נצר לשושלת צנז הידועה. מעטים היו חסידי בלז או צ'חוב. על רקע זה, אירעו לפעמים גם חילוקי־דעות בעיירה."</p>
 <p>"חסידי בובוב ניהלו פעולה מוגברת בקרב הנוער החרדי, ואף היו מביאים לסוכא בני נוער חסידי ממקומות אחרים ללמוד בבית־המדרש. פעילות זו התסיסה את החסידים האחרים ובתוכם השוחט ר' יהושע קנול, שהיה מחסידי בלז. החיכוכים הממושכים הובילו לבסוף, למרות נסיונות התיווך והפיוס, להתפלגות וכשלוש שנים לפני המלחמה עזבו חסידי בובוב את בית המדרש ויצאו להתפלל בשטיבל משלהם."</p>
 </blockquote>
-<p>זו גם החסידות של המשפחה: סבא יוחנן למד לפני המלחמה בבאבוב (מפי דב), ואחיו דב רשום בתלמידי הישיבה בתרפ"ח–תרפ"ט, "דוב קיהנרייך, 17, אהרן, סוכא" ("ארזי לבנון", עמ' קמ). בסוכא עצמה פעל סניף של ישיבת באבוב ("נר המערבי", עמ' 13). ייתכן שבני קינרייך היו בין החסידים שיצאו לשטיבל ב-1936 בערך, אבל הספר לא אומר זאת.</p>
+<p>זו גם החסידות של המשפחה: סבא יוחנן למד לפני המלחמה בבאבוב (מפי המשפחה), ואחיו דב רשום בתלמידי הישיבה בתרפ"ח–תרפ"ט, "דוב קיהנרייך, 17, אהרן, סוכא" ("ארזי לבנון", עמ' קמ). בסוכא עצמה פעל סניף של ישיבת באבוב ("נר המערבי", עמ' 13). ייתכן שבני קינרייך היו בין החסידים שיצאו לשטיבל ב-1936 בערך, אבל הספר לא אומר זאת.</p>
 <p><strong>ר' אבא'לה מסוכא.</strong> גרוס מקדיש קטע לצדיק שחי בעיירה:</p>
 <blockquote>
 <p>"ראוי לציין במיוחד את הצדיק ר' אבא'לה בוכנר, שנקרא בפי כל ר' אבא'לה מסוכא. הוא היה נכדו של ר' שלמה'לה בוכנר מקשאנוב ותלמידו של הרבי משיניבה בעל 'דברי יחזקאל'. ר' אבא'לה הגיע לסוכא בתור מלמד. במשך הזמן חדל מלעסוק בעניני פרנסה ומאחר שגם אשתו לא הרויחה כדי מחייתם מהירידים, היה מתקיים מתרומות.</p>
@@ -551,12 +551,12 @@ if(ak){(function(){
  function old(x){var a=el('textarea');a.value=x;a.style.position='fixed';a.style.opacity='0';document.body.append(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok}
  function copy(cb){var x=text();if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(x).then(function(){cb(true)},function(){cb(old(x))});else cb(old(x))}
  $$('[data-go]',ak).forEach(function(b){b.addEventListener('click',function(){var g=b.getAttribute('data-go'),x=encodeURIComponent(text());
-  if(g==='cp'){copy(function(ok){st.textContent=ok?'התשובות הועתקו. אפשר להדביק אותן בהודעה לדב.':'ההעתקה לא הצליחה. אפשר לסמן את הטקסט ולהעתיק ידנית.'});return}
+  if(g==='cp'){copy(function(ok){st.textContent=ok?'התשובות הועתקו. אפשר להדביק אותן בהודעה.':'ההעתקה לא הצליחה. אפשר לסמן את הטקסט ולהעתיק ידנית.'});return}
   if(g==='ad'){var ok=old(adr),o=$('.adr',b.parentNode);if(o)o.textContent=(ok?'הכתובת הועתקה: ':'הכתובת: ')+adr;return}
   if(g==='mp'){var o2=$('.adr',b.parentNode);if(o2)o2.textContent='לא נפתח מייל? שולחים לכתובת '+adr;location.href='mailto:'+adr+'?subject='+encodeURIComponent('תמונות למשפחה')+(full().length?'&body='+x.replace(/%0A/g,'%0D%0A'):'');return}
   if(g==='sh'){var L=F.map(function(f){return f.f});if(!can(L)){st.textContent='הטלפון לא מאפשר לשתף את התמונות מכאן. אפשר לשלוח אותן במייל לכתובת '+adr;return}
    var c=full().length&&old(text());navigator.share({files:L,title:'תמונות למשפחה',text:text()}).then(function(){st.textContent='התמונות עברו לאפליקציה שבחרתם.'+(c?' הטקסט לא מופיע שם? מדביקים אותו, הוא כבר הועתק.':'')+' במייל, הכתובת היא '+adr},function(e){if(e&&e.name!=='AbortError')st.textContent='השיתוף לא נפתח. אפשר לשלוח את התמונות במייל לכתובת '+adr});return}
-  if(g==='wa'){var no=ak.getAttribute('data-wa').replace(/\D/g,'');window.open('https://wa.me/'+no+'?text='+x,'_blank','noopener');if(!no){st.textContent='נפתח וואטסאפ. בוחרים את דב ברשימה ולוחצים על שליחה. לא נפתח? לחצו על "העתקה".';return}}
+  if(g==='wa'){var no=ak.getAttribute('data-wa').replace(/\D/g,'');window.open('https://wa.me/'+no+'?text='+x,'_blank','noopener');if(!no){st.textContent='נפתח וואטסאפ. בוחרים ברשימה את מי ששלח לכם את האתר ולוחצים על שליחה. לא נפתח? לחצו על "העתקה".';return}}
   else location.href='mailto:'+adr+'?subject='+encodeURIComponent('תשובות לשאלות המשפחה')+'&body='+x.replace(/%0A/g,'%0D%0A');
   st.textContent='נפתחה הודעה עם התשובות. נשאר רק ללחוץ שם על שליחה. לא נפתחה? לחצו על "העתקה".'})});
  upd()})()}

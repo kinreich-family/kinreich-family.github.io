@@ -240,7 +240,7 @@ html.translated-ltr,html:not(:lang(he)):not(:lang(iw)){direction:ltr}html.transl
 <blockquote>
 <p>"אבי ז"ל היה יליד העיירה דור חמישי, שמו היה ר' ברל כהנא. היה נחשב בין עשירי העיירה, סוחר גדול במובן של אז, אהוב על הבריות, מוקיר רבנן, בעל צדקה וחסד, בעל מכניס אורחים."</p>
 </blockquote>
-<p>ברל (דב) נולד בערך ב-1875. אם הוא דור חמישי, אבות אבותיו הגיעו לז'פייניק במאה ה-18, עם היהודים הראשונים. לאביו קראו יצחק, והמשפחה הייתה משפחת כוהנים. * הדוד דב מסר שאביו של יצחק נקרא אליקים געצל.</p>
+<p>ברל (דב) נולד בערך ב-1875. אם הוא דור חמישי, אבות אבותיו הגיעו לז'פייניק במאה ה-18, עם היהודים הראשונים. לאביו קראו יצחק, והמשפחה הייתה משפחת כוהנים. * דב כהנא מסר שאביו של יצחק נקרא אליקים געצל.</p>
 <p>ב-1901 נרשמו נישואיו עם חיה שרה רוזנצוויג מבז'סקו. היא נולדה ב-1882, בתו של הקצב אברהם אבא רוזנצוויג ושל רחל לבית ורדרבר. היו לה הרבה אחים. שניים מהם, מאיר וישראל, נשארו בבז'סקו והיו קצבים כמו אביהם. האח ר' לייב יצחק גר בבוכניה, חסיד בלז, ובניו היו "תלמידי חכמים גדולים". הקשר לבלז יעזור לסבא דוד ביום שיצטרך אותו.</p>
 <figure><button type="button" class="im" data-f="../img/ks-05.jpg" data-c="מצבתו של ישראל רוזנצוויג, אחי חיה שרה, בז&#x27;סקו, 1938." data-s="brzesko-briegel.pl"><img src="../img/ks-05.jpg" width="646" height="887" alt="מצבתו של ישראל רוזנצוויג, אחי חיה שרה, בז&#x27;סקו, 1938." loading="lazy"></button><figcaption>מצבתו של ישראל רוזנצוויג, אחי חיה שרה, בז&#x27;סקו, 1938.<small>brzesko-briegel.pl</small></figcaption></figure>
 
@@ -522,12 +522,12 @@ if(ak){(function(){
  function old(x){var a=el('textarea');a.value=x;a.style.position='fixed';a.style.opacity='0';document.body.append(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok}
  function copy(cb){var x=text();if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(x).then(function(){cb(true)},function(){cb(old(x))});else cb(old(x))}
  $$('[data-go]',ak).forEach(function(b){b.addEventListener('click',function(){var g=b.getAttribute('data-go'),x=encodeURIComponent(text());
-  if(g==='cp'){copy(function(ok){st.textContent=ok?'התשובות הועתקו. אפשר להדביק אותן בהודעה לדב.':'ההעתקה לא הצליחה. אפשר לסמן את הטקסט ולהעתיק ידנית.'});return}
+  if(g==='cp'){copy(function(ok){st.textContent=ok?'התשובות הועתקו. אפשר להדביק אותן בהודעה.':'ההעתקה לא הצליחה. אפשר לסמן את הטקסט ולהעתיק ידנית.'});return}
   if(g==='ad'){var ok=old(adr),o=$('.adr',b.parentNode);if(o)o.textContent=(ok?'הכתובת הועתקה: ':'הכתובת: ')+adr;return}
   if(g==='mp'){var o2=$('.adr',b.parentNode);if(o2)o2.textContent='לא נפתח מייל? שולחים לכתובת '+adr;location.href='mailto:'+adr+'?subject='+encodeURIComponent('תמונות למשפחה')+(full().length?'&body='+x.replace(/%0A/g,'%0D%0A'):'');return}
   if(g==='sh'){var L=F.map(function(f){return f.f});if(!can(L)){st.textContent='הטלפון לא מאפשר לשתף את התמונות מכאן. אפשר לשלוח אותן במייל לכתובת '+adr;return}
    var c=full().length&&old(text());navigator.share({files:L,title:'תמונות למשפחה',text:text()}).then(function(){st.textContent='התמונות עברו לאפליקציה שבחרתם.'+(c?' הטקסט לא מופיע שם? מדביקים אותו, הוא כבר הועתק.':'')+' במייל, הכתובת היא '+adr},function(e){if(e&&e.name!=='AbortError')st.textContent='השיתוף לא נפתח. אפשר לשלוח את התמונות במייל לכתובת '+adr});return}
-  if(g==='wa'){var no=ak.getAttribute('data-wa').replace(/\D/g,'');window.open('https://wa.me/'+no+'?text='+x,'_blank','noopener');if(!no){st.textContent='נפתח וואטסאפ. בוחרים את דב ברשימה ולוחצים על שליחה. לא נפתח? לחצו על "העתקה".';return}}
+  if(g==='wa'){var no=ak.getAttribute('data-wa').replace(/\D/g,'');window.open('https://wa.me/'+no+'?text='+x,'_blank','noopener');if(!no){st.textContent='נפתח וואטסאפ. בוחרים ברשימה את מי ששלח לכם את האתר ולוחצים על שליחה. לא נפתח? לחצו על "העתקה".';return}}
   else location.href='mailto:'+adr+'?subject='+encodeURIComponent('תשובות לשאלות המשפחה')+'&body='+x.replace(/%0A/g,'%0D%0A');
   st.textContent='נפתחה הודעה עם התשובות. נשאר רק ללחוץ שם על שליחה. לא נפתחה? לחצו על "העתקה".'})});
  upd()})()}
